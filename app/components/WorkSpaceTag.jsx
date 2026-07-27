@@ -20,7 +20,7 @@ const styles = StyleSheet.create({
         marginTop: 8,
     },
     tagText: {
-        color: '#F5F5F5',           
+        color: '#F5F5F',           
         fontSize: 13,
         fontWeight: '600',          
     },
