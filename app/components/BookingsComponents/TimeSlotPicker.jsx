@@ -1,7 +1,7 @@
 
 import { useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import { TIME_SLOTS } from '../../constants/timeSlots';
+import { TIME_SLOTS } from '../../../constants/timeSlots';
 
 
 const TimeSlotPicker = () => {

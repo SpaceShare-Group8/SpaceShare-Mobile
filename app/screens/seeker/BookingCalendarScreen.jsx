@@ -1,12 +1,14 @@
 
 
-import { Dimensions, ScrollView, StyleSheet, Text, View } from 'react-native'
 import { Image } from 'expo-image';
-import WorkSpaceTag from '../../components/WorkSpaceTag';
 import { MapPin, Star } from 'lucide-react-native';
-import CalenderScreen from '../../components/Calender';
-import TimeSlotPicker from '../../components/TimeSlotPicker';
-import BookingType from '../../components/BookingType';
+import { Dimensions, ScrollView, StyleSheet, Text, View } from 'react-native';
+import BookingSummaryCard from '../../components/BookingsComponents/BookingSummaryCard';
+import BookingType from '../../components/BookingsComponents/BookingType';
+import CalenderScreen from '../../components/BookingsComponents/Calender';
+import TimeSlotPicker from '../../components/BookingsComponents/TimeSlotPicker';
+import WorkSpaceTag from '../../components/BookingsComponents/WorkSpaceTag';
+import RequestBookingButton from '../../components/BookingsComponents/RequestBookingButton';
 
 
 const { width } = Dimensions.get('window');
@@ -23,7 +25,7 @@ const BookingCalendarScreen = () => {
         />
       </View>
       <View style={styles.wrapper}>
-        <WorkSpaceTag label="Co-working Space " />
+        <WorkSpaceTag label="Co-working Space" />
         <View style={styles.detailsBlock}>
           <Text style={styles.titleText}>Hub One Workspace</Text>
           <Text style={styles.descriptionText}>A modern style of meeting room perfect for conference and exclusive meetings.</Text>
@@ -49,9 +51,11 @@ const BookingCalendarScreen = () => {
         </View>
       </View>
       <View>
+        
         <View>
-            <BookingType />
+          <BookingType />
         </View>
+
         <View style={styles.calenderContainer} >
           <Text style={styles.calenderTitle} >Select Date</Text>
           <CalenderScreen />
@@ -60,6 +64,14 @@ const BookingCalendarScreen = () => {
 
       <View>
         <TimeSlotPicker />
+      </View>
+
+      <View>
+        <BookingSummaryCard />
+      </View>
+
+      <View>
+        <RequestBookingButton />
       </View>
 
 
