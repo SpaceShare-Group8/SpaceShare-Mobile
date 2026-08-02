@@ -1,8 +1,8 @@
+import { Info } from 'lucide-react-native';
 import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { Dropdown } from 'react-native-element-dropdown';
-import { BOOKING_TYPES } from '../../constants/bookingTypes';
-import { Info } from 'lucide-react-native';
+import { BOOKING_TYPES } from '../../../constants/bookingTypes';
 
 export default function BookingTypeSection() {
     const [value, setValue] = useState('instant'); // Default selected option
@@ -32,7 +32,7 @@ export default function BookingTypeSection() {
                         setValue(item.value);
                         setIsFocus(false);
                     }}
-                    // Custom dropdown arrow styling to look modern
+                 
                     iconStyle={styles.iconStyle}
                     activeColor="#F3F4F6"
                 />
